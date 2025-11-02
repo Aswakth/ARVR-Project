@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/ARVR-Project/static/css/main.9b7ad6da.css",
+    "main.js": "/ARVR-Project/static/js/main.8c3cb00d.js",
+    "static/media/finger-push-up.gif": "/ARVR-Project/static/media/finger-push-up.7c1654b3cf899a1fab91.gif",
+    "static/media/squat.gif": "/ARVR-Project/static/media/squat.d3f06303a43dd8041057.gif",
+    "static/media/dumbbell-bicep-curls.gif": "/ARVR-Project/static/media/dumbbell-bicep-curls.8ba64e8f4fa3ab5295d4.gif",
+    "static/media/Crunch.gif": "/ARVR-Project/static/media/Crunch.eae0336c4c5fd0691ce8.gif",
+    "static/media/login.svg": "/ARVR-Project/static/media/login.ffae51ca407929f2a53f47806df355a7.svg",
+    "static/media/reminder_dashboard.svg": "/ARVR-Project/static/media/reminder_dashboard.3437dbc44843ffff668a4372c213d8be.svg",
+    "static/media/motivation.svg": "/ARVR-Project/static/media/motivation.a4abab6e057ed0305e80290a01f0f9db.svg",
+    "static/media/cookies.svg": "/ARVR-Project/static/media/cookies.4587edc709e0426557685d7605d4390c.svg",
+    "static/media/logo-with-text.svg": "/ARVR-Project/static/media/logo-with-text.bf5839d367824d0136623570d8a4fefe.svg",
+    "static/media/initialIMG.svg": "/ARVR-Project/static/media/initialIMG.68b5ba3cba7e77b6e30197108b421802.svg",
+    "static/media/AdhoMukhaSvanasana.png": "/ARVR-Project/static/media/AdhoMukhaSvanasana.41d8a568deaf6496773f.png",
+    "static/media/trikonasana.png": "/ARVR-Project/static/media/trikonasana.851a4eb272add27304e4.png",
+    "static/media/popular.svg": "/ARVR-Project/static/media/popular.bb51e2502ffd2cb75bdc8015d195853d.svg",
+    "service-worker.js": "/ARVR-Project/service-worker.js",
+    "static/media/crunches.png": "/ARVR-Project/static/media/crunches.46ef519d96ce521c9709.png",
+    "static/media/yogapose.png": "/ARVR-Project/static/media/yogapose.9a2b443bf5cc59f1da8d.png",
+    "static/media/arvrlogo.svg": "/ARVR-Project/static/media/arvrlogo.5895d319703ce9939a072ddd966d8ad3.svg",
+    "index.html": "/ARVR-Project/index.html",
+    "main.9b7ad6da.css.map": "/ARVR-Project/static/css/main.9b7ad6da.css.map",
+    "main.8c3cb00d.js.map": "/ARVR-Project/static/js/main.8c3cb00d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9b7ad6da.css",
+    "static/js/main.8c3cb00d.js"
+  ]
+}
